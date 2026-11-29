@@ -1,0 +1,13 @@
+:root {
+  color: #302441;
+  background: #faf7f2;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+body { margin: 0; }
+header, main, footer { max-width: 44rem; margin: auto; padding: 1.2rem 1.3rem; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+a { color: #564078; text-underline-offset: .16em; }
+main { padding-top: clamp(2.8rem, 9vw, 6.5rem); padding-bottom: 2.6rem; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.15; }
+p { max-width: 38rem; }
+footer { border-top: 1px solid #ded5e7; }
