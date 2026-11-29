@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: auto; padding: 2rem 1.5rem; max-width: 42rem; background: #f7f4ea; color: #203a31; font: 1.0625rem/1.65 system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; }
+main { margin: 4rem 0; }
+h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.1; overflow-wrap: anywhere; }
+a { color: #235548; text-underline-offset: .2em; }
+footer { border-top: 1px solid #b6c1b7; padding-top: 1rem; }
