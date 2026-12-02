@@ -310,7 +310,7 @@
         "ios"
       ],
       "checkedAt": "2026-12-03T00:00:00Z",
-      "stageChangedAt": "2026-12-02T23:41:01Z",
+      "stageChangedAt": "2026-12-02T23:44:50Z",
       "initial": {
         "planning": "unknown",
         "acquisition": "unknown",
@@ -340,7 +340,7 @@
           "android": "na"
         },
         "review": {
-          "ios": "approved",
+          "ios": "released",
           "android": "na"
         }
       },
