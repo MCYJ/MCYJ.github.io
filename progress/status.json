@@ -459,8 +459,8 @@
       "platforms": [
         "ios"
       ],
-      "checkedAt": "2026-10-11T11:50:00Z",
-      "stageChangedAt": null,
+      "checkedAt": "2026-12-09T09:00:00Z",
+      "stageChangedAt": "2026-11-18T08:04:00Z",
       "initial": {
         "planning": "unknown",
         "acquisition": "unknown",
@@ -486,7 +486,7 @@
           }
         },
         "submission": {
-          "ios": "unknown",
+          "ios": "submitted",
           "android": "na"
         },
         "review": {
