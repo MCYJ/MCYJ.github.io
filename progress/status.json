@@ -841,8 +841,8 @@
         "ios",
         "android"
       ],
-      "checkedAt": "2026-10-22T10:08:00Z",
-      "stageChangedAt": "2026-10-22T10:08:00Z",
+      "checkedAt": "2026-12-10T04:48:34Z",
+      "stageChangedAt": "2026-12-10T04:48:34Z",
       "initial": {
         "planning": "progress",
         "acquisition": "progress",
@@ -873,7 +873,7 @@
         },
         "review": {
           "ios": "unknown",
-          "android": "reviewing"
+          "android": "released"
         }
       },
       "update": {
