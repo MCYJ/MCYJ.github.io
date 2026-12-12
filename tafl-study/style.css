@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light;
+  color: #25302b;
+  background: #f5efe0;
+  font-family: system-ui, sans-serif;
+}
+body { max-width: 71rem; margin: auto; padding-inline: clamp(1.2rem,5vw,4rem); }
+header, footer, nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+header, footer { padding: 1.15rem 0; border-block-end: 1px solid #79746066; }
+footer { border-block-start: 1px solid #79746066; border-block-end: 0; }
+.brand { display: inline-flex; align-items: center; gap: .75rem; color: inherit; font-weight: 750; text-decoration: none; }
+.brand img { border-radius: .6rem; }
+a { color: #833b25; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #833b25; outline-offset: .25rem; }
+main { padding-block: clamp(3rem,9vw,8rem); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr); align-items: center; gap: 3.2rem; }
+.article { max-width: 42rem; }
+.eyebrow { font-weight: 700; color: #733b29; }
+h1 { font: 600 clamp(2.2rem,5.7vw,4.55rem)/1.12 Georgia,serif; letter-spacing: -.03em; margin: .4em 0; word-break: keep-all; overflow-wrap: anywhere; }
+p { line-height: 1.7; word-break: keep-all; overflow-wrap: break-word; }
+.lead { font-size: clamp(1rem,2vw,1.18rem); }
+.feature { font-weight: 650; }
+figure { margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(11,1fr); aspect-ratio: 1; border: .5rem solid #3b352a; border-radius: .7rem; overflow: hidden; }
+.cell { position: relative; display: grid; place-items: center; }
+.cell.light { background: #e4ccaa; }
+.cell.dark { background: #c6a16f; }
+.cell.restricted { background: #a65335; }
+.cell.proposed { outline: .13rem solid #8a3320; outline-offset: -.14rem; }
+.cell i { inline-size: 68%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-style: normal; }
+.attacker { background: #25302b; }
+.king { color: #272c27; background: #fff5dc; font-size: clamp(.7rem,2vw,1.4rem); }
+figcaption { margin-top: .6rem; color: #574a3b; font-size: .9rem; }
+@media (max-width: 46rem) { .hero { grid-template-columns: 1fr; gap: 1.8rem; } }
