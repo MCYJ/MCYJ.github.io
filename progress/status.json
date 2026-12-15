@@ -8,8 +8,8 @@
         "ios",
         "android"
       ],
-      "checkedAt": "2026-10-11T22:47:00Z",
-      "stageChangedAt": "2026-10-11T22:47:00Z",
+      "checkedAt": "2026-12-15T19:00:00Z",
+      "stageChangedAt": "2026-12-15T18:59:10Z",
       "initial": {
         "planning": "unknown",
         "acquisition": "unknown",
@@ -55,10 +55,10 @@
             "signedBuild": "unknown"
           },
           "ios": {
-            "implementation": "complete",
-            "hostTest": "complete",
+            "implementation": "unknown",
+            "hostTest": "unknown",
             "deviceTest": "unknown",
-            "signedBuild": "complete"
+            "signedBuild": "unknown"
           },
           "android": {
             "implementation": "complete",
@@ -72,7 +72,7 @@
           "android": "submitted"
         },
         "review": {
-          "ios": "released",
+          "ios": "approved",
           "android": "released"
         }
       }
