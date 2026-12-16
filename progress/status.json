@@ -8,8 +8,8 @@
         "ios",
         "android"
       ],
-      "checkedAt": "2026-12-15T19:00:00Z",
-      "stageChangedAt": "2026-12-15T18:59:10Z",
+      "checkedAt": "2026-12-16T11:05:18Z",
+      "stageChangedAt": "2026-12-16T11:05:18Z",
       "initial": {
         "planning": "unknown",
         "acquisition": "unknown",
@@ -72,7 +72,7 @@
           "android": "submitted"
         },
         "review": {
-          "ios": "approved",
+          "ios": "released",
           "android": "released"
         }
       }
