@@ -17,3 +17,7 @@
 ## RushLabs app directory
 - /apps/ lists 154 released iOS apps. Each app has localized static store information, screenshots, direct downloads, canonical and alternate links, and MobileApplication structured data.
 - Added rushlabs-apps.xml to the sitemap index. Restored 17 missing app entry points with canonical links to their new pages. Existing support and privacy paths are unchanged.
+
+## Localized directory
+- 50 locale routes for the directory and each of the 154 apps. Category labels, search, calls to action, and screenshot captions follow the route language. English screenshots are labeled when localized artwork is unavailable.
+- Each directory links to its corresponding detail pages. The sitemap now covers 7,750 URLs. Search includes the US store name.
