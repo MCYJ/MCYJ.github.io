@@ -13,3 +13,7 @@
 - The root HTML, existing portfolio, CNAME and historical projects are unchanged.
 - Project-level robots files remain compatibility hints; Google reads robots only from the host root.
 - Sitemap index does not invent lastmod values; each child sitemap owns its editorial dates.
+
+## RushLabs app directory
+- /apps/ lists 154 released iOS apps. Each app has localized static store information, screenshots, direct downloads, canonical and alternate links, and MobileApplication structured data.
+- Added rushlabs-apps.xml to the sitemap index. Restored 17 missing app entry points with canonical links to their new pages. Existing support and privacy paths are unchanged.
