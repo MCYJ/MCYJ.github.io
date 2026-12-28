@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#142330;--quiet:#42515f;--accent:hsl(var(--h) 61% 29%);--wash:hsl(var(--h) 48% 93%)}
+body{margin:0;color:var(--ink);background:#f8f9f7;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(1080px,90%);margin:auto}
+header,nav,.brand,footer{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
+header,footer{justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid #d7deda}nav{gap:.35rem}
+.brand{font-weight:760;font-size:1.2rem;text-decoration:none;color:var(--ink);gap:.7rem}
+img{border-radius:24%;box-shadow:0 3px 8px #18243315}
+a{color:var(--accent);text-underline-offset:4px}
+nav a,select{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:14px;font:inherit;font-size:.95rem;font-weight:600;max-width:100%}
+nav a{text-decoration:none}nav a:hover,nav [aria-current]{background:var(--wash)}
+select{background:white;color:var(--ink);border:1px solid #adbab4;max-width:min(100%,230px)}
+:focus-visible{outline:3px solid #216cc1;outline-offset:3px}
+main{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,6vw,90px);padding:clamp(48px,9vw,132px) 0;align-items:center}
+main>*,nav,.brand{min-width:0;max-width:100%}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2.25rem,5vw,4.35rem);letter-spacing:-.04em;line-height:1.14;margin:16px 0 22px;text-wrap:balance}
+:lang(ar),:lang(ur),:lang(he),:lang(hi),:lang(ta),:lang(th){letter-spacing:normal;line-height:1.5}
+.lead{font-size:1.16rem;line-height:1.65;color:var(--quiet);white-space:pre-line}
+.kicker{color:var(--accent);font-weight:700}
+aside{background:#142330;border-radius:26px;padding:clamp(22px,4vw,44px);color:white}
+article+article{border-top:1px solid #ffffff30;margin-top:20px;padding-top:20px}
+h2{font-size:1rem;margin-bottom:7px;color:hsl(var(--h) 72% 81%)}
+article p{white-space:pre-line;unicode-bidi:plaintext}
+body[data-page="0"] article p{font-size:1.32rem;font-weight:600;font-variant-numeric:tabular-nums}
+.note{margin-top:24px;color:var(--quiet)}
+footer{border-top:1px solid #d7deda;font-size:.94rem}
+footer a{display:inline-block;min-height:44px;padding-block:10px}
+address{font-style:normal}
+@media(max-width:780px){main{grid-template-columns:1fr;padding-block:38px}header{gap:14px}nav a{padding-inline:10px}footer{gap:4px}h1{line-height:1.3}}
